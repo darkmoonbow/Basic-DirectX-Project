@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BlockIconGenerator/BlockIconGenerator.vcxproj" Id="9634b203-40ca-445a-b08a-2e9348a02109" />
+</Solution>
